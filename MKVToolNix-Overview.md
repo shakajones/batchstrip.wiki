@@ -6,7 +6,7 @@ In brief, here is a list of their surface-level functionality:
 - mkvextract extracts specific parts from an .mkv file to other file formats
 - mkvpropedit edits properties of existing .mkv files, such as tags, default tracks, and chapters
 
-The documentation suggests that mkvpropedit is the most efficient tool for changing the default tracks, but it does not have functionality for removing elements other than attachments (which are files other than tracks, see [Matroska](https://github.com/shakajones/groupstrip/wiki/Matroska).
+The documentation suggests that mkvpropedit is the most efficient tool for changing the default tracks, but it does not have functionality for removing elements other than attachments (which are files other than tracks, see [Matroska](https://github.com/shakajones/groupstrip/wiki/Matroska)).
 
 The most obvious approach to optimizing a .mkv appears to be to use mkvextract to pull out desired tracks/files/chapters etc, and then use mkvmerge to create new a .mkv from the extracted files. An additional functionality could use mkvinfo to display the contents of the .mkv to the user before processing to allow them to select which media should be preserved in the optimized files.
 
