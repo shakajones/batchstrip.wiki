@@ -23,5 +23,3 @@ The required development code is tagged with a version number and deployed to th
 - GitHub Actions used to deploy to DockerHub.
 - GitHub Actions used to run tests.
 - A test failure will stop the deploy. 
-
-# 
