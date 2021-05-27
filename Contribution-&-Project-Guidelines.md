@@ -1,7 +1,9 @@
 # Definition of Done
 GroupStrip's definition of done for: 
+
 **Documentation Cards:**
 The required documentation is completed and added to the Wiki.
+
 **Development Cards:**
 The required development code is tagged with a version number and deployed to the public DockerHub project page.
 
