@@ -1,0 +1,1 @@
+- https://tdarr.io/: does this but I hate the UI. its overly complicated and isn't intuitive, but people create templates that others can use to automate transcoding of files in various ways. - Derek 
