@@ -2,7 +2,7 @@ MKVToolNix comes with a GUI as part of the official install package. Individual 
 
 > Sorry, but such a feature will never be implemented in MKVToolNix GUI itself.
 
-The documentation instead provides (helpful examples of scripting shell commands in Ruby)[https://gitlab.com/mbunkus/mkvtoolnix/-/wikis/Automation-examples]. The below example demonstrates how a simple library can be created for interacting with the CLI interface, and thus can be used as a basis for our batch processes.
+The documentation instead provides (helpful examples of scripting shell commands in Ruby)[https://gitlab.com/mbunkus/mkvtoolnix/-/wikis/Automation-examples]). The below example demonstrates how a simple library can be created for interacting with the CLI interface, and thus can be used as a basis for our batch processes.
 
 ```
 #!/usr/bin/env ruby
