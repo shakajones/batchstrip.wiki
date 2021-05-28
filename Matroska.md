@@ -2,8 +2,8 @@
 
 First, it is essential to clarify exactly “What an Audio/Video container is”, to avoid any misunderstandings:
 
-    - It is NOT a video or audio compression format (codec)
-    - It is an envelope for which there can be many audio, video, and subtitles streams, allowing the user to store a complete movie or CD in a single file.
+- It is NOT a video or audio compression format (codec)
+- It is an envelope for which there can be many audio, video, and subtitles streams, allowing the user to store a complete movie or CD in a single file.
 
 A Matroska always contains an EBML header and a Segment Element as the Root Element. It can potentially contain any number of the eight Top Level Elements.
 
@@ -35,7 +35,7 @@ The Tracks Element MUST identify all the data needed by the codec to decode the 
 |        |            | CodecPrivate |
 |        |            |--------------|
 |        |            | CodecName    |
-|        |            |----------------------------------+
+|        |            |----------------------------------|
 |        |            | Video        | FlagInterlaced    |
 |        |            |              |-------------------|
 |        |            |              | FieldOrder        |
