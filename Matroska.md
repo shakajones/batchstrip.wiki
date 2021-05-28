@@ -2,8 +2,8 @@
 
 First, it is essential to clarify exactly “What an Audio/Video container is”, to avoid any misunderstandings:
 
-    * It is NOT a video or audio compression format (codec)
-    * It is an envelope for which there can be many audio, video, and subtitles streams, allowing the user to store a complete movie or CD in a single file.
+    - It is NOT a video or audio compression format (codec)
+    - It is an envelope for which there can be many audio, video, and subtitles streams, allowing the user to store a complete movie or CD in a single file.
 
 A Matroska always contains an EBML header and a Segment Element as the Root Element. It can potentially contain any number of the eight Top Level Elements.
 
@@ -23,7 +23,7 @@ The Tracks Element MUST identify all the data needed by the codec to decode the 
 # Chapters
 The Chapters Element lists all of the chapters. Chapters are a way to set predefined points to jump to in video or audio.
 
-#Cues
+# Cues
 The Cues Element is used to seek when playing back a file by providing a temporal index for some of the Tracks. It is similar to the SeekHead Element, but used for seeking to a specific time when playing back the file. It is possible to seek without this element, but it is much more difficult because a Matroska Reader would have to ‘hunt and peck’ through the file looking for the correct timestamp.
 
 The Cues Element SHOULD contain at least one CuePoint Element. Each CuePoint Element stores the position of the Cluster that contains the BlockGroup or SimpleBlock Element. The timestamp is stored in the CueTime Element and location is stored in the CueTrackPositions Element.
