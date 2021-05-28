@@ -20,47 +20,31 @@ The Tracks Element defines the technical details for each track and can store th
 
 The Tracks Element MUST identify all the data needed by the codec to decode the data of the specified track. However, the data required is contingent on the codec used for the track. For example, a Track Element for uncompressed audio only requires the audio bit rate to be present. A codec such as AC-3 would require that the CodecID Element be present for all tracks, as it is the primary way to identify which codec to use to decode the track.
 
-| Tracks | TrackEntry | TrackNumber  |
-|        |            |--------------|
-|        |            | TrackUID     |
-|        |            |--------------|
-|        |            | TrackType    |
-|        |            |--------------|
-|        |            | Name         |
-|        |            |--------------|
-|        |            | Language     |
-|        |            |--------------|
-|        |            | CodecID      |
-|        |            |--------------|
-|        |            | CodecPrivate |
-|        |            |--------------|
-|        |            | CodecName    |
-|        |            |----------------------------------|
-|        |            | Video        | FlagInterlaced    |
-|        |            |              |-------------------|
-|        |            |              | FieldOrder        |
-|        |            |              |-------------------|
-|        |            |              | StereoMode        |
-|        |            |              |-------------------|
-|        |            |              | AlphaMode         |
-|        |            |              |-------------------|
-|        |            |              | PixelWidth        |
-|        |            |              |-------------------|
-|        |            |              | PixelHeight       |
-|        |            |              |-------------------|
-|        |            |              | DisplayWidth      |
-|        |            |              |-------------------|
-|        |            |              | DisplayHeight     |
-|        |            |              |-------------------|
-|        |            |              | AspectRatioType   |
-|        |            |              |-------------------|
-|        |            |              | Color             |
-|        |            |----------------------------------|
-|        |            | Audio        | SamplingFrequency |
-|        |            |              |-------------------|
-|        |            |              | Channels          |
-|        |            |              |-------------------|
-|        |            |              | BitDepth          |
+Tracks
+	->	TrackEntry
+			->	TrackNumber
+				TrackUID     
+				TrackType
+				Name
+				Language
+				CodecID
+				CodecPrivate
+				CodecName
+					->	Video
+						->	FlagInterlaced
+							FieldOrder
+							StereoMode
+							AlphaMode
+							PixelWidth
+							PixelHeight
+							DisplayWidth
+							DisplayHeight
+							AspectRatioType
+							Color
+						Audio
+						->	SamplingFrequency
+							Channels
+							BitDepth
 
 A simple diagram of the child elements of a track. See the full specification [here](https://www.matroska.org/technical/elements.html).
 
