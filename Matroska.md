@@ -46,7 +46,7 @@ The Tracks Element MUST identify all the data needed by the codec to decode the 
             - Channels
             - BitDepth
 
-A simple diagram of the child elements of a track. See the full specification [here](https://www.matroska.org/technical/elements.html).
+*A simple diagram of the child elements of a track. See the full specification [here](https://www.matroska.org/technical/elements.html).*
 
 # Chapters
 The Chapters Element lists all of the chapters. Chapters are a way to set predefined points to jump to in video or audio.
