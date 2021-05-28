@@ -1,1 +1,2 @@
 - https://tdarr.io/: does this but I hate the UI. its overly complicated and isn't intuitive, but people create templates that others can use to automate transcoding of files in various ways. - Derek 
+- https://blogs.sapib.ca/apps/mkvcleaver/ : Similar to optimizer however passes commands to mkvextract for batch extraction rather than mkvmerge for remuxing.
